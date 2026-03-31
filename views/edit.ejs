@@ -1,0 +1,24 @@
+<link rel="stylesheet" href="/styles.css">
+
+<div class="container">
+  <div class="card">
+    <h2>Edit Post</h2>
+
+    <form method="POST" action="/posts/<%= post.id %>?_method=PUT&token=<%= token %>" enctype="multipart/form-data">
+      <input name="title" value="<%= post.title %>" required>
+      <textarea name="content" required><%= post.content %></textarea>
+
+      <p>Current Image:</p>
+      <% if(post.image){ %>
+        <img src="/uploads/<%= post.image %>" style="max-width:200px; margin-bottom:10px;">
+      <% } else { %>
+        <p>No image uploaded.</p>
+      <% } %>
+
+      <P>Change Image:</P>
+      <input type="file" name="image">
+
+      <button class="btn-warning">Update</button>
+    </form>
+  </div>
+</div>

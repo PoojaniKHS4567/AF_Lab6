@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+
+# Uploaded images
+uploads/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Optional: VSCode settings
+.vscode/
